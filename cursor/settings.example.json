@@ -1,0 +1,10 @@
+{
+  "overrideOpenAiBaseUrl": "https://getheli.ru/v1",
+  "openAiApiKey": "sk-heli-your-key",
+  "recommendedModels": [
+    "google/gemma-4-26b-a4b-it:free",
+    "google/gemma-4-31b-it:free",
+    "deepseek/deepseek-v4-flash",
+    "anthropic/claude-sonnet-4.6"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://getheli.ru",
+    "ANTHROPIC_AUTH_TOKEN": "sk-heli-your-key",
+    "ANTHROPIC_MODEL": "google/gemma-4-26b-a4b-it:free",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "google/gemma-4-26b-a4b-it:free"
+  }
+}
