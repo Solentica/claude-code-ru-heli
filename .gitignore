@@ -1,0 +1,10 @@
+.env
+.env.*
+*.local.json
+settings.json
+config.toml
+profile.json
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store

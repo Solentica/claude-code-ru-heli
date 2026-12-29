@@ -1,0 +1,7 @@
+{
+  "apiProvider": "openai",
+  "openAiBaseUrl": "https://getheli.ru/v1",
+  "openAiApiKey": "sk-heli-your-key",
+  "openAiModelId": "google/gemma-4-26b-a4b-it:free",
+  "note": "Укажите ключ только в секретах расширения Cline в VS Code, не сохраняйте реальный ключ в git."
+}

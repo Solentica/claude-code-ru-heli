@@ -1,0 +1,10 @@
+# Скопируйте в ~/.codex/config.toml (не коммитьте реальный ключ в git).
+# Передайте ключ через переменную окружения: export HELI_API_KEY="sk-heli-..."
+model_provider = "heli"
+model = "google/gemma-4-26b-a4b-it:free"
+
+[model_providers.heli]
+name = "Heli"
+base_url = "https://getheli.ru/v1"
+env_key = "HELI_API_KEY"
+wire_api = "chat"
